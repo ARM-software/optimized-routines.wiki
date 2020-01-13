@@ -16,17 +16,17 @@ Optimized implementations of various library functions for ARM architecture proc
 |Function|AArch32|AArch64|AArch64-SVE|
 |-|-|-|-|
 |memcpy|:heavy_check_mark:|:heavy_check_mark:||
-|memmove||:heavy_check_mark:|:heavy_check_mark:||
+|memmove||:heavy_check_mark:||
 |memset|:heavy_check_mark:|:heavy_check_mark:||
 |memchr|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
-|memcmp||:heavy_check_mark:||:heavy_check_mark:|
+|memcmp||:heavy_check_mark:|:heavy_check_mark:|
 |strcpy|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |strcmp|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |strncmp||:heavy_check_mark:|:heavy_check_mark:|
 |strchr||:heavy_check_mark:|:heavy_check_mark:|
 |strrchr||:heavy_check_mark:|:heavy_check_mark:|
 |strchrnul||:heavy_check_mark:|:heavy_check_mark:|
-|strlen||:heavy_check_mark:|:heavy_check_mark:|
+|strlen|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |strnlen||:heavy_check_mark:|:heavy_check_mark:|
 
 ## Releases
@@ -38,7 +38,7 @@ Optimized implementations of various library functions for ARM architecture proc
 ### 20.02 (Feb 2020) release
 * strrchr routine (In trunk now)
 * Vector version of pow routine.
-* Improved memcpy, memove, memcmp, strlen and strnlen
+* Improved memcpy, memmove, memcmp, strlen and strnlen
 * Erf function
 ### 20.05 (May 2020) release
 * TBC

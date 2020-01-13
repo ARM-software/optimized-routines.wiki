@@ -4,9 +4,7 @@ Optimized implementations of various library functions for ARM architecture proc
 |Function|Float-Scalar|Double-Scalar|Float-Vector|Double-Vector|
 |-|-|-|-|-|
 |exp|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
-|exp_1u|:x:|:x:|:heavy_check_mark:|:x:|
 |exp2|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
-|exp2_1u|:x:|:x:|:heavy_check_mark:|:x:|
 |pow|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:|
 |log|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |log2|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|

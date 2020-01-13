@@ -36,3 +36,11 @@ Optimized implementations of various library functions for ARM architecture proc
 |strlen||:heavy_check_mark:|:heavy_check_mark:|
 |strnlen||:heavy_check_mark:|:heavy_check_mark:|
 
+## Roadmap
+### 20.02 (Feb 2020) release
+* Vector version of pow routine.
+* Improved memcpy, memove, memcmp, strlen and strnlen
+* Erf function
+### 20.05 (May 2020) release
+* TBC
+

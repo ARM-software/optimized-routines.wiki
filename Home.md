@@ -1,6 +1,6 @@
 Optimized implementations of various library functions for ARM architecture processors
-
-### Math routines
+### Status (Latest in trunk)
+#### Math routines
 |Function|Float-Scalar|Double-Scalar|Float-Vector|Double-Vector|
 |-|-|-|-|-|
 |exp|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
@@ -14,7 +14,7 @@ Optimized implementations of various library functions for ARM architecture proc
 |cos|:heavy_check_mark:|:x:|:heavy_check_mark:|:heavy_check_mark:|
 |sincos|:heavy_check_mark:|:x:|:x:|:x:|
 
-### String routines
+#### String routines
 |Function|AArch32|AArch64|AArch64-SVE|
 |-|-|-|-|
 |memcpy|:heavy_check_mark:|:heavy_check_mark:||

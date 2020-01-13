@@ -1,10 +1,5 @@
 Optimized implementations of various library functions for ARM architecture processors
 
-### Releases
-* Quarterly release YY.MM format.
-* Last release 19.11 (Nov 2019)
-* Next release 20.02 (Feb 2020)
-
 ### Math routines
 |Function|Float-Scalar|Double-Scalar|Float-Vector|Double-Vector|
 |-|-|-|-|-|
@@ -36,8 +31,14 @@ Optimized implementations of various library functions for ARM architecture proc
 |strlen||:heavy_check_mark:|:heavy_check_mark:|
 |strnlen||:heavy_check_mark:|:heavy_check_mark:|
 
+## Releases
+* Quarterly release YY.MM format.
+* Last release 19.11 (Nov 2019)
+* Next release 20.02 (Feb 2020)
+
 ## Roadmap
 ### 20.02 (Feb 2020) release
+* strrchr routine (In trunk now)
 * Vector version of pow routine.
 * Improved memcpy, memove, memcmp, strlen and strnlen
 * Erf function

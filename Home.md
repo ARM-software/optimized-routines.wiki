@@ -40,6 +40,7 @@ Optimized implementations of various library functions for ARM architecture proc
 * Vector version of pow routine.
 * Improved memcpy, memmove, memcmp, strlen and strnlen
 * Erf function
+* Partial implementation of strstr and memmem
 ### 20.05 (May 2020) release
 * TBC
 

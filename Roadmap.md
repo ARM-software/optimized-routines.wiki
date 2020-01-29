@@ -11,4 +11,6 @@
     - checksum 
 ### 20.05 (early May 2020) release
 * Benchmarking code for strings and memory routines.
+### 20.08 (early Aug 2020) release
+* TBC
 

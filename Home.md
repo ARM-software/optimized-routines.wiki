@@ -9,4 +9,4 @@ Optimized implementations of various library functions for ARM architecture proc
 * Next release 20.02 (Feb 2020)
 
 ## Roadmap
-See [[Roadmap]]
+Details in the [[Roadmap]] page

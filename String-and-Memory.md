@@ -1,4 +1,4 @@
-### String routines
+### String and memory routines
 |Function|AArch32|AArch64|AArch64-SVE|
 |-|-|-|-|
 |memcpy|:heavy_check_mark:|:heavy_check_mark:||

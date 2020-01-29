@@ -10,5 +10,5 @@
 * Networking routines
     - checksum 
 ### 20.05 (early May 2020) release
-* TBC
+* Benchmarking code for strings and memory routines.
 

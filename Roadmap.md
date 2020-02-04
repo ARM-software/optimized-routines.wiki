@@ -2,7 +2,7 @@
 ### 20.02 (end Feb 2020) release
 * String/memory routines
     - strrchr routine
-    - Improved memcpy, memmove, memcmp, strlen and strnlen
+    - Improved memcpy, memmove, memset, memcmp, strlen and strnlen
     - Partial implementation of strstr and memmem
 * Math routines
     - Vector version of pow routine.

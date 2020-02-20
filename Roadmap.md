@@ -3,6 +3,7 @@
 * String/memory routines
     - (In trunk) strrchr routine
     - (In trunk) Improved memcpy
+    - (In trunk) strlen - MTE variant
     - Partial implementation of strstr and memmem
 * Math routines
     - (In trunk) Vector version of pow routine 

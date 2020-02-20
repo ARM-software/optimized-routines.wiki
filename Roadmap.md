@@ -5,10 +5,10 @@
     - Improved memcpy, memmove, memset, memcmp, strlen and strnlen
     - Partial implementation of strstr and memmem
 * Math routines
-    - Vector version of pow routine.
+    - (In trunk) Vector version of pow routine 
     - Erf function
 * Networking routines
-    - checksum 
+    - Checksum 
 ### 20.05 (early May 2020) release
 * Benchmarking code for strings and memory routines.
 ### 20.08 (early Aug 2020) release

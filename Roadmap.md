@@ -5,7 +5,7 @@
     - (In trunk) Improved memcpy and memmove (no-SIMD version)
     - (In trunk) strlen - MTE variant
     - Improved memcpy and memmove (SIMD version)
-    - Improved memset (SIMD and no-SIMD version)
+    - Improved memset
 * Math routines
     - (In trunk) Vector version of pow routine 
     - Erf function

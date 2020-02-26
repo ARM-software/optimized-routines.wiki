@@ -2,8 +2,10 @@
 ### 20.02 (end Feb 2020) release
 * String/memory routines
     - (In trunk) strrchr routine
+    - (In trunk) stpcpy routine
     - (In trunk) Improved memcpy and memmove (no-SIMD version)
     - (In trunk) strlen - MTE variant
+    - (In trunk) strchr - MTE variant
     - Improved memcpy and memmove (SIMD version)
     - Improved memset
 * Math routines

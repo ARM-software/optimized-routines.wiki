@@ -12,7 +12,8 @@
     - (In trunk) Vector version of pow routine 
     - Erf function
 * Networking routines
-    - Checksum 
+    - Checksum
+* Improved build system
 ### 20.05 (early May 2020) release
 * Benchmarking code for strings and memory routines.
 * String/memory routines

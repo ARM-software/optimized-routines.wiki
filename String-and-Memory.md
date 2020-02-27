@@ -9,7 +9,7 @@
 |strcpy|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||
 |strcmp|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||
 |strncmp||:heavy_check_mark:|:heavy_check_mark:||
-|strchr||:heavy_check_mark:|:heavy_check_mark:||
+|strchr||:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |strrchr||:heavy_check_mark:|:heavy_check_mark:||
 |strchrnul||:heavy_check_mark:|:heavy_check_mark:||
 |strlen|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|

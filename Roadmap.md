@@ -1,6 +1,9 @@
 ## Upcoming releases
-### 20.05 (early May 2020) release
-* To be confirmed.
+### 20.05 (May 2020) release
+* MTE variants of string routines
+
+### 20.08 (Early Aug 2020) release
+* To be confirmed
 
 ### Future
 * Benchmarking code for strings and memory routines.

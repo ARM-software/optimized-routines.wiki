@@ -5,9 +5,12 @@
   * string: MTE variants of common string routines
   * string: Changes to support BTI
   * string: memrchr
-  * Benchmark: memcpy
 * Performance improvements
   * string: TBC
+* Benchmark and tests
+  * string: New memcpy benchmark
+  * string: TBC
+
 ### 20.08 (Aug 2020) release
 * Tentative release date - Week of Aug 10th
 * Features - To be confirmed

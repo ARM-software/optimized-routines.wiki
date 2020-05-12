@@ -1,11 +1,13 @@
 ## Upcoming releases
 ### 20.05 (May 2020) release
 * Tentative release date - Week of May 25th.
-* Features
-  * MTE variants of string routines
-  * Memcpy benchmark
-  * Enable AArch64 routines to be compiled with BTI enabled.
-
+* New functionality (64-bit Arm)
+  * string: MTE variants of common string routines
+  * string: Changes to support BTI
+  * string: memrchr
+  * Benchmark: memcpy
+* Performance improvements
+  * string: TBC
 ### 20.08 (Aug 2020) release
 * Tentative release date - Week of Aug 10th
 * Features - To be confirmed

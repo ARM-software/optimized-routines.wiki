@@ -2,9 +2,9 @@
 ### 20.05 (May 2020) release
 * Tentative release date - Week of May 25th.
 * New functionality (64-bit Arm)
-  * string: Optimized MTE variants of strlen, strnlen, strchr, strchrnul, strrchr, memchr, memrchr
+  * string: Optimized MTE variants of strlen, strnlen, strchr, strchrnul, strrchr, memchr, memrchr, strcpy, stpcpy, strcmp, strncmp
   * string: Changes to support BTI
-  * string: New optimized memrchr
+  * string: New optimized memrchr, strnlen
 * Performance improvements
   * strchr/strchrnul: 21% improvement on long strings
   * strrchr: 11% improvement

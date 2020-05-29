@@ -5,7 +5,7 @@
   * string: Optimized MTE variants of strlen, strnlen, strchr, strchrnul, strrchr, memchr, memrchr, strcpy, stpcpy, strcmp, strncmp
   * string: Changes to support BTI
   * string: New optimized memrchr, strnlen
-* Performance improvements
+* Performance improvements (Neoverse N1)
   * strchr/strchrnul: 21% improvement on long strings
   * strrchr: 11% improvement
   * strnlen: 130% improvement on long strings, 50% on short strings

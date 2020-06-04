@@ -2,6 +2,7 @@ Optimized implementations of various library functions for ARM architecture proc
 ## Status 
 * [[String and memory]] routines
 * [[Math]] routines
+* Networking - Checksum routine
 
 ## Releases
 * Quarterly release YY.MM format.

@@ -18,19 +18,16 @@
   * memset
 * Scalar Math routines
   * exp10, exp10f
-  * From Manchester:
-    * erf, erfc, erff, erfcf
-    * log10, log10f
+  * erf, erfc, erff, erfcf
+  * log10, log10f
 * Vector math routines (NEON)
-  * From Manchester:
-    * log10, log10f
-    * erf, erfc
-    * atan, atanf
+  * log10, log10f
+  * erf, erfc
+  * atan, atanf
 * Vector math routines (SVE)
-  * From Manchester:
-    * erf, erfc
-    * atan, atanf
-    * exp, expf
-    * log, logf
-    * sin, sinf
-    * cos, cosf
+  * erf, erfc
+  * atan, atanf
+  * exp, expf
+  * log, logf
+  * sin, sinf
+  * cos, cosf

@@ -17,11 +17,20 @@
 * Benchmarking code for strings and memory routines
   * memset
 * Scalar Math routines
-  * erf
   * exp10, exp10f
-  * log10
-  * TBC
+  * From Manchester:
+    * erf, erfc, erff, erfcf
+    * log10, log10f
 * Vector math routines (NEON)
-  * TBC
+  * From Manchester:
+    * log10, log10f
+    * erf, erfc
+    * atan, atanf
 * Vector math routines (SVE)
-  * TBC
+  * From Manchester:
+    * erf, erfc
+    * atan, atanf
+    * exp, expf
+    * log, logf
+    * sin, sinf
+    * cos, cosf

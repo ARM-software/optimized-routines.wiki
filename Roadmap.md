@@ -1,6 +1,6 @@
 ## Upcoming releases
 ### 20.08 (Aug 2020) release
-* Tentative release date - Week of Aug 10th
+* Planned release date - Week of Aug 10th
 * String routines performance improvements
   * strlen
 * Benchmarking code for strings and memory routines
@@ -18,10 +18,10 @@
   * memset
 * Scalar Math routines
   * erf
-  * exp10, log10
-  * exp10f
-  * atan
-* Vector Math routines (NEON)
+  * exp10, exp10f
+  * log10
   * TBC
-* Vector Math routines (SVE)
-  * atan
+* Vector math routines (NEON)
+  * TBC
+* Vector math routines (SVE)
+  * TBC

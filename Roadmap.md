@@ -1,8 +1,13 @@
 ## Upcoming releases
 ### 20.08 (Aug 2020) release
 * Planned release date - Week of Aug 10th
+* Bug fixes
+  * strcmp-mte nul check
+  * strncmp-mte with large size
+  * arm memcpy with large size (CVE-2020-6096)
 * String routines performance improvements
   * strlen
+  * memmove with backward copy
 * Benchmarking code for strings and memory routines
   * strlen
 

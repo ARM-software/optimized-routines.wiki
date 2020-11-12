@@ -1,7 +1,7 @@
 ## Upcoming releases
 ### 20.11 (Nov 2020) release
 * Tentative release date - Week of Nov 9th
-* Features - To be confirmed
+* Features - erff scalar math routine.
 
 ### Future
 * String routines performance improvements
@@ -11,7 +11,7 @@
   * memset
 * Scalar Math routines
   * exp10, exp10f
-  * erf, erfc, erff, erfcf
+  * erf, erfc, erfcf
   * log10, log10f
 * Vector math routines (NEON)
   * log10, log10f

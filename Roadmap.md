@@ -1,7 +1,7 @@
 ## Upcoming releases
-### 20.11 (Nov 2020) release
-* Tentative release date - Week of Nov 9th
-* Features - erff and erf scalar math routine.
+### 21.02 (Feb 2020) release
+* Tentative release date - Week of Feb 8th
+* Features - TBC
 
 ### Future
 * String routines performance improvements

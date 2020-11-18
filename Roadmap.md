@@ -1,5 +1,5 @@
 ## Upcoming releases
-### 21.02 (Feb 2020) release
+### 21.02 (Feb 21) release
 * Tentative release date - Week of Feb 8th
 * Features - TBC
 

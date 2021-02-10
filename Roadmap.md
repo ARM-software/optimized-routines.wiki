@@ -1,7 +1,7 @@
 ## Upcoming releases
 ### 21.02 (Feb 21) release
-* Tentative release date - Week of Feb 8th
-* Features - TBC
+* Tentative release date - Week of Feb 15th
+* Features - MTE (Memory Tagging Extension) variants of a few string routines.
 
 ### Future
 * String routines performance improvements

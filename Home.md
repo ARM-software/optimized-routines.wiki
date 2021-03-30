@@ -6,8 +6,8 @@ Optimized implementations of various library functions for ARM architecture proc
 
 ## Releases
 * Quarterly release YY.MM format.
-* Last release 20.11 (Nov 2020)
-* Next release 21.02 (Feb 2021)
+* Last release 21.02 (Feb 2021)
+* Next release 21.05 (May 2021)
 
 ## Roadmap
 Details in the [[Roadmap]] page

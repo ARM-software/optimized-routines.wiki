@@ -1,6 +1,6 @@
 ## Upcoming releases
-### 21.05 (May 21) release
-* Tentative release date - Week of May 17th
+### 21.08 (Aug 21) release
+* Tentative release date - Week of Aug 17th
 
 ### Future
 * String routines performance improvements
